@@ -88,7 +88,7 @@ export default function AddArticleDrawer({ isOpen, onClose, onArticleCreated }) 
         formData.append("image", imageFile); // backend upload.single("image") se match karta hai
       }
 
-      const response = await axios.post(`${API_BASE_URL}/api/articles`, formData, {
+      const response = await axios.post(`${API_BASE_URL}/articles`, formData, {
         headers: {
           Authorization: token ? `Bearer ${token}` : "",
           "Content-Type": "multipart/form-data",
